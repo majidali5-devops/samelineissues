@@ -2,7 +2,7 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 
 HOST = "0.0.0.0"
 <<<<<<< HEAD
-PORT = 6000
+PORT = 9000
 
 
 class MyHandler(BaseHTTPRequestHandler):
