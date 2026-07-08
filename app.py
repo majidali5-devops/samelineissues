@@ -1,7 +1,9 @@
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
 HOST = "0.0.0.0"
+<<<<<<< HEAD
 PORT = 6000
+
 
 class MyHandler(BaseHTTPRequestHandler):
     def do_GET(self):
